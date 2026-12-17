@@ -553,9 +553,18 @@ public class ExcelSkaner
                     ruchka.Kod = (short)RuchkaNames.PB_1700A;
                 else if (ap.IndexOf("DL") >= 0)
                 {
-                    ruchka.Kod = (short)RuchkaNames.АП_DoorLock;
                     if (ap.IndexOf("накладная") >= 0)
+                    {
+                        if(ap.IndexOf("раб. створка") >= 0)
+                            ruchka.Kod = (short)RuchkaNames.PB_1700A;
+
+                        if(ap.IndexOf("пассив. створка") >= 0)
+                            ruchka.Kod = (short)RuchkaNames.PB_1700C;
+
                         ruchka.FromTable = "Внимание DL-накладная!!!!";
+                    }
+                    else
+                        ruchka.Kod = (short)RuchkaNames.АП_DoorLock;
                 }
 
                 if (i == (int) Stvorka.Активная)
