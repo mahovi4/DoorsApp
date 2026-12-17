@@ -14,7 +14,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>laVMtZbo7GmxwP2w9bHlZyCC4NSuq82rK4cfdmY8uwA=</dsig:DigestValue>
+        <dsig:DigestValue>d2G8h7QMagaxv9JqQ8xcGMsLBMDtr6fTOYnrG5A3uEk=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
